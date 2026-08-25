@@ -56,10 +56,10 @@ test = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/evatube/evatube"
-Repository = "https://github.com/evatube/evatube"
-Issues = "https://github.com/evatube/evatube/issues"
-Changelog = "https://github.com/evatube/evatube/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/projectevangelion/evatube"
+Repository = "https://github.com/projectevangelion/evatube"
+Issues = "https://github.com/projectevangelion/evatube/issues"
+Changelog = "https://github.com/projectevangelion/evatube/blob/main/CHANGELOG.md"
 
 [project.scripts]
 evatube = "evatube.__main__:main"

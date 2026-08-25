@@ -14,7 +14,7 @@ All contributors and maintainers are expected to adhere to our [Code of Conduct]
 
 ### 1. Reporting Bugs
 
-- Search the existing [GitHub Issues](https://github.com/evatube/evatube/issues) to ensure the issue has not already been reported.
+- Search the existing [GitHub Issues](https://github.com/projectevangelion/evatube/issues) to ensure the issue has not already been reported.
 - If not found, open a new issue using our **Bug Report** template.
 - Include detailed information:
   - Operating system and Python version

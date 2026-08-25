@@ -2,9 +2,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![CI Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/evatube/evatube/actions)
+[![CI Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/projectevangelion/evatube/actions)
 [![Code Style: Ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/evatube/evatube/blob/main/CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/projectevangelion/evatube/blob/main/CONTRIBUTING.md)
 
 **EvaTube** is a high-performance, modular media extraction and downloading engine written in Python with zero third-party runtime dependencies. It provides a robust command-line interface and Python API for downloading video and audio streams, extracting formats, and muxing adaptive tracks with FFmpeg.
 
@@ -37,7 +37,7 @@
 ### Option 1: Install from Source (Recommended for Development)
 
 ```bash
-git clone https://github.com/evatube/evatube.git
+git clone https://github.com/projectevangelion/evatube.git
 cd evatube
 pip install -e .
 ```
