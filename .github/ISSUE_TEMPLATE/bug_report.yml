@@ -1,0 +1,82 @@
+name: Bug Report
+description: File a bug report or issue with EvaTube
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue! Please provide as much detail as possible to help us reproduce and resolve the problem.
+
+  - type: input
+    id: url
+    attributes:
+      label: Target URL
+      description: The URL that caused the issue (if applicable).
+      placeholder: https://www.youtube.com/watch?v=...
+    validations:
+      required: false
+
+  - type: textarea
+    id: command
+    attributes:
+      label: Command Executed / Code Snippet
+      description: What command or Python code did you run?
+      placeholder: evatube mp4 "https://..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: traceback
+    attributes:
+      label: Output / Error Traceback
+      description: Copy and paste the full output from your terminal or Python traceback.
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Linux (Ubuntu/Debian)
+        - Linux (Arch/Fedora/Other)
+        - macOS
+        - Windows 10/11
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: python-version
+    attributes:
+      label: Python Version
+      placeholder: "e.g. 3.12.2"
+    validations:
+      required: true
+
+  - type: input
+    id: ffmpeg-version
+    attributes:
+      label: FFmpeg Version
+      placeholder: "e.g. 6.1.1 (or not installed)"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I have verified that this issue is not already reported in existing issues.
+          required: true
+        - label: I am using the latest version of EvaTube.
+          required: true

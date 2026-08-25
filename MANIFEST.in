@@ -1,0 +1,16 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include CONTRIBUTING.md
+include CODE_OF_CONDUCT.md
+include SECURITY.md
+include pyproject.toml
+include HOW_TO_BUILD_YOUR_OWN_MEDIA_DOWNLOADER.md
+
+recursive-include src/evatube *.py py.typed
+recursive-include tests *.py
+
+global-exclude *.py[cod] __pycache__ *.so *.dylib .DS_Store
+prune reference
+prune downloads
+prune .github

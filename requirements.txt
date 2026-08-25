@@ -1,0 +1,5 @@
+# EvaTube core engine requires zero third-party Python runtime packages.
+# Python 3.10+ standard library is used for HTTP, JSON, threading, and crypto.
+#
+# External System Requirement:
+# - FFmpeg (required for lossless stream muxing, audio extraction, and thumbnail embedding)

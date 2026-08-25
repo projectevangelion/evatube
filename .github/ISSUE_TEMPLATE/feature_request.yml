@@ -1,0 +1,46 @@
+name: Feature Request / Extractor Proposal
+description: Suggest a new feature, platform extractor, or improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We appreciate suggestions for new extractors, CLI options, and architecture improvements!
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - New Platform Extractor
+        - CLI Improvement
+        - Post-Processing / FFmpeg Feature
+        - Performance & Downloader Optimization
+        - Python API Enhancement
+        - Documentation
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Motivation
+      description: Is your feature request related to a problem? Please describe clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution / Feature Description
+      description: Describe the solution you would like to see implemented.
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example URLs or Usage
+      description: Provide sample URLs, API endpoints, or CLI usage examples if applicable.
+    validations:
+      required: false
